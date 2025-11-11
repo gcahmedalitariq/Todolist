@@ -1,7 +1,4 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package calculator;
 import java.io.*;
 import java.nio.file.Files;
@@ -13,7 +10,7 @@ public class Storage {
 
     public Storage() {
         String home = System.getProperty("user.home");
-        file = Path.of(home, ".todoapp_tasks.dat");
+        file = Path.of(home, ".todoapp_task.dat");
     }
 
     @SuppressWarnings("unchecked")
@@ -45,4 +42,3 @@ public class Storage {
         }
     }
 }
-
